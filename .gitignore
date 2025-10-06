@@ -1,0 +1,37 @@
+# wandb 
+**/wandb/
+*.wandb
+**/artifacts/
+artifacts/
+
+# data
+**/data/
+**/cifar_data/
+**/iframe_figures/
+**/results/
+**/saved_models/
+**/checkpoints/
+**/out/
+**/outputs/
+**/multirun/
+**/*.csv
+
+# Python
+*.pyc
+__pycache__/
+venv/
+lop/
+*.egg-info/
+dist/
+build/
+*.egg
+# ignore .bak files
+*.bak
+
+# Jupyter Lab
+.ipynb_checkpoints/
+.DS_Store
+
+notebooks/results_plasticity
+# ignore claude generated files 
+**/CLAUDE.md 
