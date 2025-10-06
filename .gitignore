@@ -35,3 +35,4 @@ build/
 notebooks/results_plasticity
 # ignore claude generated files 
 **/CLAUDE.md 
+paper.zip
